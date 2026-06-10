@@ -170,4 +170,7 @@ Responsável pelo registro: ${resp}`;
  document.getElementById('result').scrollIntoView({behavior:'smooth',block:'nearest'});}
 document.getElementById('seg').addEventListener('click',e=>{const btn=e.target.closest('button');if(!btn)return;
  document.querySelectorAll('#seg button').forEach(x=>x.classList.remove('on'));btn.classList.add('on');K=btn.dataset.k;fillTeams()});
-document.getEl
+document.getElementById('team').addEventListener('change',render);
+fillTeams();
+</script>
+</body></html>

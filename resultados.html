@@ -107,4 +107,6 @@ function render(){
 }
 document.getElementById('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  document.querySelectorAll('#seg button').forEach(x=>x.classList.remove('on'));b.classList.add('on');FILT=b.dataset.k;render();});
-load();setInterval(load,30000)
+load();setInterval(load,30000);
+</script>
+</body></html>
